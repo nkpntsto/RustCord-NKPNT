@@ -12,11 +12,23 @@ A lightweight, native Discord desktop client written in **Rust** with **egui** �
 ดาวน์โหลดตัวติดตั้งเวอร์ชันล่าสุดได้ที่หน้า GitHub Releases:  
 👉 **[https://github.com/nkpntsto/RustCord-NKPNT/releases](https://github.com/nkpntsto/RustCord-NKPNT/releases)**
 
-- ดาวน์โหลดไฟล์ `RustCordSetup-0.4.52.exe` แล้วดับเบิลคลิกเพื่อติดตั้งได้ทันที
+- ดาวน์โหลดไฟล์ `RustCordSetup-0.4.53.exe` แล้วดับเบิลคลิกเพื่อติดตั้งได้ทันที
 
 ---
 
-## ✨ สิ่งที่เพิ่มและปรับปรุงในเวอร์ชันนี้ (v0.4.52)
+## ✨ สิ่งที่เพิ่มและปรับปรุงในเวอร์ชันนี้ (v0.4.53)
+
+### 🆕 อัปเดตใหม่ใน v0.4.53
+- **📜 เมนูคลิกขวาเลื่อนขึ้นลงได้เมื่อหน้าจอเล็ก (Scrollable Context Menus):** แก้ไขเมนูคลิกขวา (ข้อความ, ห้องแชท/เซิร์ฟเวอร์, ห้องเสียง) ที่ยาวเกินขอบหน้าต่างเมื่อย่อจอเล็ก ให้สามารถเลื่อนสกรอลล์ขึ้นลงได้ทันทีโดยไม่ต้องขยายหน้าต่าง
+- **📱💻 แสดงไอคอนอุปกรณ์ (PC / มือถือ / เว็บ) ในช่อง Voice Chat:** แสดงไอคอนอุปกรณ์ข้างชื่อผู้ใช้ในห้องเสียง เพื่อให้รู้ทันทีว่าแต่ละคนเข้าห้องเสียงจาก PC, มือถือ หรือเว็บ
+- **🎞️ ชื่อที่ยาวเกินกรอบเลื่อนอัตโนมัติ (Marquee Scrolling Names):** เมื่อชื่อผู้ใช้ในแผงข้อมูลมุมซ้ายล่าง, ห้องเสียง (Voice Chat) หรือรายการแชทส่วนตัว (DM) ยาวเกินพื้นที่ ชื่อจะค่อยๆ เลื่อนไปทางซ้ายและวนซ้ำอัตโนมัติให้อ่านได้ครบทั้งชื่อ
+- **🔍 ซูมหน้าจอแชร์จอด้วยลูกกลิ้งเมาส์ (Mouse-Wheel Screen Share Zoom):** ขณะดูแชร์จอ (ทั้งโหมดปกติและเต็มจอ Fullscreen) สามารถเลื่อนลูกกลิ้งเมาส์เพื่อซูมเข้า-ออกได้ตั้งแต่ `1x` ถึง `5x` ตามตำแหน่งเคอร์เซอร์ พร้อมลากเลื่อนดูจุดต่างๆ ได้ทันที
+
+> ดูรายละเอียดเฉพาะอัปเดตเวอร์ชันนี้ได้ที่ [RELEASE_v0.4.53.md](RELEASE_v0.4.53.md)
+
+---
+
+## ✨ ฟีเจอร์หลักทั้งหมดของเวอร์ชัน NKPNT STUDIO OFFICIAL
 
 ### 1. 🧩 ระบบโคลนโปรแกรมในตัว (Built-in Multi-Instance Clones)
 - เข้าไปที่ **Settings → About → Clones (Multi-Instance)**
@@ -56,7 +68,7 @@ A lightweight, native Discord desktop client written in **Rust** with **egui** �
 cargo build --profile fast-release -p rustcord -p rustcord-setup
 
 # แพ็กเป็นไฟล์ตัวติดตั้งเดียว (Installer)
-.\target\fast-release\rustcord-pack.exe .\target\fast-release\rustcord-setup.exe "dist\RustCordSetup-0.4.52.exe"
+.\target\fast-release\rustcord-pack.exe .\target\fast-release\rustcord-setup.exe "dist\RustCordSetup-0.4.53.exe"
 ```
 
 ---
